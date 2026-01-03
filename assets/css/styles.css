@@ -381,6 +381,10 @@ img {
   font-size: 0.95rem;
 }
 
+.express-light {
+  filter: invert(1);
+}
+
 
 /* ===== CONTACT NOTE =====*/
 .contact__note {
